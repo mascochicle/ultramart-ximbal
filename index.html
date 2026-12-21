@@ -44,6 +44,7 @@ button{width:100%;margin-top:18px;padding:16px;font:inherit;font-weight:900;font
 button:disabled{opacity:.6}
 .aviso{font-size:.85rem;color:#555;margin-top:8px}
 .gracias{display:none;text-align:center;background:#fff;border-radius:14px;padding:26px 18px}
+.yahay{background:#FFF3E8;border-left:5px solid var(--naranja);padding:10px 12px;border-radius:8px;text-align:left}
 .gracias h2{font-size:1.5rem}
 .tienda{margin-top:26px;background:var(--marino);color:#fff;border-radius:14px;padding:18px}
 .tienda h3{margin:0 0 8px;color:var(--naranja)}
@@ -98,7 +99,7 @@ footer{text-align:center;font-size:.8rem;color:#777;padding:10px 0 24px}
 </details>
 <details class="grupo">
   <summary><span>Vodka</span><b class="cuenta" data-g="4"></b></summary>
-  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Smirnoff de sabores" data-tipo="Vodka"><span>Smirnoff de sabores</span></label><label class="chip"><input type="checkbox" name="lic" value="Absolut de sabores" data-tipo="Vodka"><span>Absolut de sabores</span></label><label class="chip"><input type="checkbox" name="lic" value="Grey Goose" data-tipo="Vodka"><span>Grey Goose</span></label><label class="chip"><input type="checkbox" name="lic" value="Stolichnaya" data-tipo="Vodka"><span>Stolichnaya</span></label>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Grey Goose" data-tipo="Vodka"><span>Grey Goose</span></label><label class="chip"><input type="checkbox" name="lic" value="Stolichnaya" data-tipo="Vodka"><span>Stolichnaya</span></label>
     <label class="chip otro"><input type="checkbox" name="tipo" value="Vodka" data-g="4"><span>Otro…</span></label>
   </div>
   <input class="otro-txt" data-g="4" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
@@ -119,14 +120,14 @@ footer{text-align:center;font-size:.8rem;color:#777;padding:10px 0 24px}
 </details>
 <details class="grupo">
   <summary><span>Cremas y licores</span><b class="cuenta" data-g="7"></b></summary>
-  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Kahlúa" data-tipo="Cremas y licores"><span>Kahlúa</span></label><label class="chip"><input type="checkbox" name="lic" value="Licor de café" data-tipo="Cremas y licores"><span>Licor de café</span></label><label class="chip"><input type="checkbox" name="lic" value="Jägermeister" data-tipo="Cremas y licores"><span>Jägermeister</span></label><label class="chip"><input type="checkbox" name="lic" value="Amaretto" data-tipo="Cremas y licores"><span>Amaretto</span></label><label class="chip"><input type="checkbox" name="lic" value="Frangelico" data-tipo="Cremas y licores"><span>Frangelico</span></label><label class="chip"><input type="checkbox" name="lic" value="Midori" data-tipo="Cremas y licores"><span>Midori</span></label>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Kahlúa" data-tipo="Cremas y licores"><span>Kahlúa</span></label><label class="chip"><input type="checkbox" name="lic" value="Licor de café" data-tipo="Cremas y licores"><span>Licor de café</span></label><label class="chip"><input type="checkbox" name="lic" value="Jägermeister" data-tipo="Cremas y licores"><span>Jägermeister</span></label><label class="chip"><input type="checkbox" name="lic" value="Frangelico" data-tipo="Cremas y licores"><span>Frangelico</span></label><label class="chip"><input type="checkbox" name="lic" value="Midori" data-tipo="Cremas y licores"><span>Midori</span></label>
     <label class="chip otro"><input type="checkbox" name="tipo" value="Cremas y licores" data-g="7"><span>Otro…</span></label>
   </div>
   <input class="otro-txt" data-g="7" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
 </details>
 <details class="grupo">
   <summary><span>Vino y espumoso</span><b class="cuenta" data-g="8"></b></summary>
-  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Vino mexicano (Valle de Guadalupe)" data-tipo="Vino y espumoso"><span>Vino mexicano (Valle de Guadalupe)</span></label><label class="chip"><input type="checkbox" name="lic" value="Espumoso / champaña" data-tipo="Vino y espumoso"><span>Espumoso / champaña</span></label><label class="chip"><input type="checkbox" name="lic" value="Sidra" data-tipo="Vino y espumoso"><span>Sidra</span></label>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Vino mexicano (Valle de Guadalupe)" data-tipo="Vino y espumoso"><span>Vino mexicano (Valle de Guadalupe)</span></label>
     <label class="chip otro"><input type="checkbox" name="tipo" value="Vino y espumoso" data-g="8"><span>Otro…</span></label>
   </div>
   <input class="otro-txt" data-g="8" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
@@ -143,18 +144,22 @@ footer{text-align:center;font-size:.8rem;color:#777;padding:10px 0 24px}
   </form>
   <div class="gracias" id="gracias">
     <h2>¡Gracias!</h2>
+    <div id="yaHay"></div>
     <p>Ya lo anotamos. Si dejaste tu WhatsApp o tu correo, te avisamos cuando llegue.</p>
   </div>
   <section class="tienda">
     <h3>Ultra-Mart Ximbal</h3>
     <p><b>Horario:</b> Abierto las 24 horas</p>
-    <p><b>Dirección:</b> <span class="pend">pendiente</span> </p>
-    <p><b>Correo:</b> <a href="mailto:tiendasultramart@gmail.com">tiendasultramart@gmail.com</a></p><p><b>Messenger:</b> <span class="pend">liga de Facebook: pendiente</span></p>
+    <p><b>Dirección:</b> Av. Lázaro Cárdenas 86, esquina con C. Mercurio, Valle del Sol, 24090 San Francisco de Campeche <a href="https://maps.google.com/?cid=6488029340259380513">Cómo llegar</a></p>
+    <p><b>Correo:</b> <a href="mailto:tiendasultramart@gmail.com">tiendasultramart@gmail.com</a></p><p><b>Messenger:</b> <a class="btn-wa" href="https://m.me/100095381591399">Escríbenos por Messenger</a></p>
   </section>
 </main>
 <footer>Ultra-Mart · Ximbal</footer>
 <script>
-const GF = {"action": "https://docs.google.com/forms/d/e/1FAIpQLSexG6n58ygZi1DjO5fGS_UoCQetKo-AVmYmZHqLwHeDXECqNQ/formResponse", "licores": "entry.563902406", "tipo": "entry.1820853624", "texto": "entry.1859549683", "correo": "entry.697829841", "whatsapp": "entry.824329877", "canal": "entry.387450677"};
+const GF = {"action": "https://docs.google.com/forms/d/e/1FAIpQLSexG6n58ygZi1DjO5fGS_UoCQetKo-AVmYmZHqLwHeDXECqNQ/formResponse", "licores": "entry.563902406", "tipo": "entry.1820853624", "texto": "entry.1859549683", "correo": "entry.697829841", "whatsapp": "entry.824329877", "canal": "entry.387450677", "vendemos": "entry.1978916678"};
+const CAT = [{"n": "José Cuervo", "a": ["jose cuervo", "cuervo"], "v": [["especial", "reposado"], ["blanco", "plata", "silver", "tradicional"]]}, {"n": "Don Julio", "a": ["don julio"], "v": [["70", "anejo", "cristalino"], ["reposado"]]}, {"n": "Herradura", "a": ["herradura"], "v": [["antiguo", "cristalino"]]}, {"n": "Dobel", "a": ["maestro dobel", "dobel"], "v": [["cristalino", "diamante"]]}, {"n": "El Jimador", "a": ["jimador"], "v": [["blanco", "reposado"]]}, {"n": "Diezmo", "a": ["diezmo"], "v": [["reposado"]]}, {"n": "Reserva de Papi", "a": ["reserva de papi"], "v": [[]]}, {"n": "Cabrito", "a": ["cabrito"], "v": [["reposado"]]}, {"n": "Centinela", "a": ["centinela"], "v": [["clasico"]]}, {"n": "Don Ramón", "a": ["don ramon"], "v": [["reposado"]]}, {"n": "Gran Malo", "a": ["gran malo"], "v": [["tamarindo"]]}, {"n": "Sauza", "a": ["sauza"], "v": [["reposado"]]}, {"n": "400 Conejos", "a": ["400 conejos"], "v": [["joven"]]}, {"n": "El Compadre", "a": ["el compadre"], "v": [["joven", "reposado"]]}, {"n": "Rancho Escondido", "a": ["rancho escondido"], "v": [[]]}, {"n": "Quita Penas", "a": ["quita penas"], "v": [[]]}, {"n": "Bacardí", "a": ["bacardi"], "v": [["blanco", "carta"]]}, {"n": "Capitán Morgan", "a": ["capitan morgan", "captain morgan", "morgan"], "v": [["spiced"]]}, {"n": "Kraken", "a": ["kraken"], "v": [["black", "spiced"]]}, {"n": "Matusalem", "a": ["matusalem"], "v": [["10", "clasico"], ["platino"]]}, {"n": "Santoro", "a": ["santoro"], "v": [["habanero"]]}, {"n": "Caña Real", "a": ["cana real"], "v": [["blanco"]]}, {"n": "Los Reyes", "a": ["los reyes"], "v": [[]]}, {"n": "Absolut", "a": ["absolut"], "v": [["original"], ["extrakt"]]}, {"n": "Smirnoff", "a": ["smirnoff"], "v": [["21"], ["tamarindo"]]}, {"n": "Oso Negro", "a": ["oso negro"], "v": [[]]}, {"n": "Varsovia", "a": ["varsovia"], "v": [[]]}, {"n": "Zaverich", "a": ["zaverich"], "v": [[]]}, {"n": "Boker", "a": ["boker"], "v": [[]]}, {"n": "Ballantine's", "a": ["ballantines", "ballantine"], "v": [[]]}, {"n": "Black & White", "a": ["black and white", "black & white", "black y white"], "v": [[]]}, {"n": "Buchanan's", "a": ["buchanans", "buchanan"], "v": [["12"]]}, {"n": "Chivas", "a": ["chivas"], "v": [["12"]]}, {"n": "Johnnie Walker", "a": ["johnnie walker", "johnny walker", "jhonny walker", "walker", "etiqueta"], "v": [["black", "double"], ["black"], ["red"]]}, {"n": "Jack Daniel's", "a": ["jack daniels", "jack daniel", "jack"], "v": [[]]}, {"n": "Label 5", "a": ["label 5"], "v": [[]]}, {"n": "Macallan", "a": ["macallan"], "v": [["18"]]}, {"n": "McAndrews", "a": ["mc andrews", "mcandrews"], "v": [[]]}, {"n": "Passport", "a": ["passport"], "v": [[]]}, {"n": "William Lawson's", "a": ["william lawson", "lawsons", "lawson"], "v": [[]]}, {"n": "Grand Douglas", "a": ["grand douglas"], "v": [[]]}, {"n": "Azteca de Oro", "a": ["azteca de oro"], "v": [[]]}, {"n": "Fundador", "a": ["fundador"], "v": [["solera"]]}, {"n": "Torres", "a": ["torres"], "v": [["10", "gran", "reserva"], ["5", "solera"]]}, {"n": "Martell", "a": ["martell"], "v": [[]]}, {"n": "Tres Coronas", "a": ["tres coronas"], "v": [[]]}, {"n": "Baileys", "a": ["baileys", "bailey"], "v": [["original"]]}, {"n": "Licor 43", "a": ["licor 43"], "v": [[]]}, {"n": "Disaronno", "a": ["disaronno", "disarono", "amaretto"], "v": [[]]}, {"n": "Cherry Marnier", "a": ["cherry marnier"], "v": [[]]}, {"n": "Curazao azul", "a": ["curazao", "curacao"], "v": [["blue"]]}, {"n": "Xtabentún", "a": ["xtabentun"], "v": [[]]}, {"n": "Controy", "a": ["controy"], "v": [["naranja"]]}, {"n": "Rompope Coronado", "a": ["rompope"], "v": [[]]}, {"n": "Sidra", "a": ["sidra", "valle redondo"], "v": [[]]}, {"n": "Espumoso", "a": ["espumoso", "champana", "champagne", "verdi"], "v": [[]]}, {"n": "Boone's", "a": ["boones", "boone"], "v": [[]]}, {"n": "Ladrón de Manzana", "a": ["ladron de manzana"], "v": [[]]}, {"n": "Casillero del Diablo", "a": ["casillero del diablo", "casillero"], "v": [[]]}, {"n": "Riunite", "a": ["riunite", "lambrusco"], "v": [[]]}, {"n": "Concha y Toro", "a": ["concha y toro", "reservado", "trio"], "v": [[]]}, {"n": "Black Swan", "a": ["black swan"], "v": [[]]}, {"n": "Mapu", "a": ["mapu"], "v": [[]]}, {"n": "Sichel", "a": ["sichel"], "v": [[]]}, {"n": "Castillo de Liria", "a": ["castillo de liria"], "v": [[]]}, {"n": "Cono Sur", "a": ["cono sur"], "v": [[]]}, {"n": "Murice", "a": ["murice"], "v": [[]]}, {"n": "Alfonso VI", "a": ["alfonso vi"], "v": [[]]}, {"n": "Las Moras", "a": ["las moras"], "v": [[]]}, {"n": "Luis Felipe Edwards", "a": ["luis felipe edwards", "luis f edwards"], "v": [[]]}, {"n": "Maza Cruz", "a": ["maza cruz"], "v": [[]]}, {"n": "Puerta Vieja", "a": ["puerta vieja"], "v": [[]]}, {"n": "Ramirana", "a": ["ramirana"], "v": [[]]}, {"n": "Sangre de Cristo", "a": ["sangre de cristo"], "v": [[]]}, {"n": "Settesoli", "a": ["settesoli"], "v": [[]]}, {"n": "Tarapacá", "a": ["tarapaca"], "v": [[]]}, {"n": "Viñas Luján", "a": ["vinas lujan"], "v": [[]]}];
+const VAR = new Set(["blanco", "plata", "silver", "reposado", "anejo", "extra", "cristalino", "joven", "especial", "tradicional", "diamante", "hacienda", "original", "extrakt", "sabores", "sabor", "tamarindo", "spiced", "clasico", "habanero", "honey", "fire", "apple", "gold", "blue", "red", "black", "double", "green", "platinum", "platino", "solera", "oro", "dorado", "antiguo", "carta", "mango", "citron", "limon", "lima", "vainilla", "durazno", "manzana", "fresa", "frambuesa", "coco", "pina", "sandia", "uva", "naranja", "cereza", "pepino", "menta", "cafe", "chocolate", "canela", "mandarina", "jamaica", "maracuya", "guayaba", "pera", "mora", "berries", "reserva", "gran", "single", "malt", "70", "5", "10", "12", "15", "18", "21", "25"]);
+const SIN = {"negra": "black", "negro": "black", "roja": "red", "rojo": "red", "azul": "blue", "dorada": "gold", "dorado": "gold", "verde": "green", "doble": "double", "rep": "reposado", "anejo": "anejo", "platinum": "platino", "plateado": "plata", "cristal": "cristalino"};
 const canal = (new URLSearchParams(location.search).get('c') || 'directo').slice(0,30);
 const f = document.getElementById('f');
 function contar(){
@@ -163,6 +168,23 @@ function contar(){
     const n=det.querySelectorAll('input[type=checkbox]:checked').length;
     b.textContent = n ? n : '';
   });
+}
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’'´`.]/g,'').replace(/\bn[°ºo]\s*(?=\d)/g,' ');}
+function revisar(txt){
+  const out=[], vistos=new Set();
+  norm(txt).split(/,|;|\n|\s+y\s+|\s+o\s+|\//).forEach(seg=>{
+    const s=' '+seg.replace(/[^a-z0-9& ]/g,' ').replace(/\s+/g,' ').trim()+' ';
+    for(const m of CAT){
+      if(vistos.has(m.n)) continue;
+      if(!m.a.some(a=>s.includes(' '+a+' '))) continue;
+      vistos.add(m.n);
+      const pal=s.trim().split(' ').map(w=>SIN[w]||w).filter(w=>VAR.has(w));
+      const ok=!pal.length || m.v.some(v=>pal.every(w=>v.includes(w)));
+      out.push({n:m.n, k: ok?'sí':'otra presentación'});
+      break;
+    }
+  });
+  return out;
 }
 f.addEventListener('change', ev=>{
   const t=ev.target;
@@ -184,15 +206,25 @@ f.addEventListener('submit', async ev=>{
   const wa=document.getElementById('wa').value.replace(/[^0-9+]/g,'').slice(0,15);
   const mail=document.getElementById('mail').value.trim().slice(0,120);
   if(!lic.length && !tipos.length && !texto){ alert('Marca o escribe al menos un licor.'); return; }
+  // ¿Escribió algo que sí vendemos? (solo campos libres; la lista de marcar es de lo que no hay)
+  const libres=[texto];
+  f.querySelectorAll('input[name=tipo]:checked').forEach(x=>libres.push(document.querySelector('.otro-txt[data-g="'+x.dataset.g+'"]').value));
+  const ya=revisar(libres.join(' , '));
   const btn=document.getElementById('enviar'); btn.disabled=true; btn.textContent='Enviando…';
   if(GF.action){
     const d=new URLSearchParams();
     d.append(GF.licores, lic.join(', ')); d.append(GF.tipo, tipos.join(', '));
     d.append(GF.texto, texto); d.append(GF.correo, mail); d.append(GF.whatsapp, wa); d.append(GF.canal, canal);
+    d.append(GF.vendemos, ya.map(r=>r.k+': '+r.n).join(', ') || 'no');
     try{ await fetch(GF.action,{method:'POST',mode:'no-cors',body:d}); }catch(e){}
   } else {
-    console.log('VISTA PREVIA, no se envía:', {licores:lic.join(', '), tipo:tipos.join(', '), texto, correo:mail, whatsapp:wa, canal});
+    console.log('VISTA PREVIA, no se envía:', {licores:lic.join(', '), tipo:tipos.join(', '), texto, correo:mail, whatsapp:wa, canal, vendemos:ya});
   }
+  const si=ya.filter(r=>r.k==='sí').map(r=>r.n), otra=ya.filter(r=>r.k==='otra presentación').map(r=>r.n);
+  let msg='';
+  if(si.length) msg+='<p class="yahay"><b>¡'+(si.length>1?'Esos':'Ese')+' sí lo manejamos!</b> ('+si.join(', ')+'). Seguro se nos acabó; gracias por avisarnos, lo reponemos.</p>';
+  if(otra.length) msg+='<p class="yahay">De '+otra.join(', ')+' sí manejamos otras presentaciones; tomamos nota de la que buscas.</p>';
+  document.getElementById('yaHay').innerHTML=msg;
   f.style.display='none'; document.getElementById('gracias').style.display='block';
   window.scrollTo(0,0);
 });
