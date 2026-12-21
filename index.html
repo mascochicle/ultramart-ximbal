@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultra-Mart Ximbal · ¿No encontraste tu licor?</title>
+<meta name="description" content="Dinos qué licor buscabas y no encontraste en Ultra-Mart Ximbal. Te avisamos cuando llegue.">
+<meta property="og:title" content="Ultra-Mart Ximbal · ¿No encontraste tu licor?">
+<meta property="og:description" content="Dinos qué buscabas y te avisamos cuando llegue.">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--marino:#000168;--naranja:#F47B20;--crema:#F6EFE3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;background:var(--crema);color:#1b1b2f}
+header{background:var(--marino);color:#fff;text-align:center;padding:22px 16px 0}
+header img{width:110px;height:auto}
+header h1{margin:8px 0 2px;font-weight:900;font-size:1.6rem;letter-spacing:.5px}
+header h1 small{display:block;font-size:.9rem;font-weight:700;color:var(--naranja);letter-spacing:3px}
+.franja{background:var(--naranja);height:14px;margin-top:18px}
+.lema{color:#fff;opacity:.85;font-size:.95rem;margin:6px 0 0}
+main{max-width:560px;margin:0 auto;padding:18px 14px 40px}
+h2{color:var(--marino);font-weight:900;font-size:1.35rem;margin:6px 0 4px}
+p.intro{margin:0 0 14px;line-height:1.4}
+.grupo{background:#fff;border-radius:14px;margin:0 0 10px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.grupo summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:900;color:var(--marino);display:flex;justify-content:space-between;align-items:center}
+.grupo summary::-webkit-details-marker{display:none}
+.grupo summary::after{content:"+";font-size:1.4rem;color:var(--naranja)}
+.grupo[open] summary::after{content:"–"}
+.cuenta:not(:empty){background:var(--naranja);color:#fff;border-radius:99px;padding:1px 9px;font-size:.8rem;margin-left:auto;margin-right:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px}
+.chip input{position:absolute;opacity:0}
+.chip span{display:inline-block;padding:9px 13px;border:2px solid var(--marino);border-radius:99px;font-size:.95rem;color:var(--marino);background:#fff;cursor:pointer;user-select:none}
+.chip input:checked+span{background:var(--marino);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--naranja)}
+.chip.otro span{border-style:dashed}
+.otro-txt,textarea,input[type=email],input[type=tel]{width:100%;font:inherit;padding:12px;border:2px solid #cfc7b8;border-radius:10px;background:#fff}
+.otro-txt{margin:0 14px 14px;width:calc(100% - 28px)}
+label.sub{display:block;font-size:.9rem;color:#333;margin:10px 0 4px}
+.campo{display:block;font-weight:700;color:var(--marino);margin:16px 0 6px}
+.campo small{font-weight:400;color:#555}
+button{width:100%;margin-top:18px;padding:16px;font:inherit;font-weight:900;font-size:1.1rem;background:var(--naranja);color:#fff;border:0;border-radius:12px;cursor:pointer}
+button:disabled{opacity:.6}
+.aviso{font-size:.85rem;color:#555;margin-top:8px}
+.gracias{display:none;text-align:center;background:#fff;border-radius:14px;padding:26px 18px}
+.gracias h2{font-size:1.5rem}
+.tienda{margin-top:26px;background:var(--marino);color:#fff;border-radius:14px;padding:18px}
+.tienda h3{margin:0 0 8px;color:var(--naranja)}
+.tienda p{margin:4px 0}
+.tienda a{color:#fff}
+.btn-wa{display:inline-block;margin-top:10px;background:var(--naranja);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+.pend{background:#ffe08a;color:#5a4300;border-radius:6px;padding:1px 6px;font-size:.85rem}
+.preview{background:#ffe08a;color:#5a4300;text-align:center;font-size:.85rem;padding:6px}
+footer{text-align:center;font-size:.8rem;color:#777;padding:10px 0 24px}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.svg" alt="Ultra-Mart">
+  <h1>Ultra-Mart<small>XIMBAL</small></h1>
+  <p class="lema">La fría, a tu hora.</p>
+  <div class="franja"></div>
+</header>
+<main>
+  <form id="f">
+    <h2>¿No encontraste tu licor?</h2>
+    <p class="intro">Márcalo aquí y lo tomamos en cuenta para el próximo pedido. Puedes marcar varios.</p>
+    
+<details class="grupo" open>
+  <summary><span>Tequila</span><b class="cuenta" data-g="0"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="José Cuervo Tradicional Reposado" data-tipo="Tequila"><span>José Cuervo Tradicional Reposado</span></label><label class="chip"><input type="checkbox" name="lic" value="1800" data-tipo="Tequila"><span>1800</span></label><label class="chip"><input type="checkbox" name="lic" value="Herradura Reposado" data-tipo="Tequila"><span>Herradura Reposado</span></label><label class="chip"><input type="checkbox" name="lic" value="Maestro Dobel Blanco" data-tipo="Tequila"><span>Maestro Dobel Blanco</span></label><label class="chip"><input type="checkbox" name="lic" value="Don Julio Blanco" data-tipo="Tequila"><span>Don Julio Blanco</span></label><label class="chip"><input type="checkbox" name="lic" value="Hornitos" data-tipo="Tequila"><span>Hornitos</span></label><label class="chip"><input type="checkbox" name="lic" value="Cazadores" data-tipo="Tequila"><span>Cazadores</span></label><label class="chip"><input type="checkbox" name="lic" value="Centenario" data-tipo="Tequila"><span>Centenario</span></label><label class="chip"><input type="checkbox" name="lic" value="Gran Centenario Cristalino" data-tipo="Tequila"><span>Gran Centenario Cristalino</span></label><label class="chip"><input type="checkbox" name="lic" value="Sauza Hacienda" data-tipo="Tequila"><span>Sauza Hacienda</span></label><label class="chip"><input type="checkbox" name="lic" value="100 Años" data-tipo="Tequila"><span>100 Años</span></label><label class="chip"><input type="checkbox" name="lic" value="Tequila Corralejo" data-tipo="Tequila"><span>Tequila Corralejo</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Tequila" data-g="0"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="0" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Mezcal</span><b class="cuenta" data-g="1"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Mezcal Unión" data-tipo="Mezcal"><span>Mezcal Unión</span></label><label class="chip"><input type="checkbox" name="lic" value="Montelobos" data-tipo="Mezcal"><span>Montelobos</span></label><label class="chip"><input type="checkbox" name="lic" value="Amarás" data-tipo="Mezcal"><span>Amarás</span></label><label class="chip"><input type="checkbox" name="lic" value="Mezcal 400 Conejos Reposado" data-tipo="Mezcal"><span>Mezcal 400 Conejos Reposado</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Mezcal" data-g="1"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="1" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Ron</span><b class="cuenta" data-g="2"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Bacardí Añejo" data-tipo="Ron"><span>Bacardí Añejo</span></label><label class="chip"><input type="checkbox" name="lic" value="Bacardí Solera" data-tipo="Ron"><span>Bacardí Solera</span></label><label class="chip"><input type="checkbox" name="lic" value="Havana Club" data-tipo="Ron"><span>Havana Club</span></label><label class="chip"><input type="checkbox" name="lic" value="Flor de Caña" data-tipo="Ron"><span>Flor de Caña</span></label><label class="chip"><input type="checkbox" name="lic" value="Appleton" data-tipo="Ron"><span>Appleton</span></label><label class="chip"><input type="checkbox" name="lic" value="Malibú" data-tipo="Ron"><span>Malibú</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Ron" data-g="2"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="2" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Whisky</span><b class="cuenta" data-g="3"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Jim Beam" data-tipo="Whisky"><span>Jim Beam</span></label><label class="chip"><input type="checkbox" name="lic" value="Johnnie Walker Gold / Blue" data-tipo="Whisky"><span>Johnnie Walker Gold / Blue</span></label><label class="chip"><input type="checkbox" name="lic" value="Buchanan&#x27;s 18" data-tipo="Whisky"><span>Buchanan&#x27;s 18</span></label><label class="chip"><input type="checkbox" name="lic" value="Old Parr" data-tipo="Whisky"><span>Old Parr</span></label><label class="chip"><input type="checkbox" name="lic" value="Jameson" data-tipo="Whisky"><span>Jameson</span></label><label class="chip"><input type="checkbox" name="lic" value="Glenfiddich" data-tipo="Whisky"><span>Glenfiddich</span></label><label class="chip"><input type="checkbox" name="lic" value="Crown Royal" data-tipo="Whisky"><span>Crown Royal</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Whisky" data-g="3"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="3" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Vodka</span><b class="cuenta" data-g="4"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Smirnoff de sabores" data-tipo="Vodka"><span>Smirnoff de sabores</span></label><label class="chip"><input type="checkbox" name="lic" value="Absolut de sabores" data-tipo="Vodka"><span>Absolut de sabores</span></label><label class="chip"><input type="checkbox" name="lic" value="Grey Goose" data-tipo="Vodka"><span>Grey Goose</span></label><label class="chip"><input type="checkbox" name="lic" value="Stolichnaya" data-tipo="Vodka"><span>Stolichnaya</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Vodka" data-g="4"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="4" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Ginebra</span><b class="cuenta" data-g="5"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Tanqueray" data-tipo="Ginebra"><span>Tanqueray</span></label><label class="chip"><input type="checkbox" name="lic" value="Bombay Sapphire" data-tipo="Ginebra"><span>Bombay Sapphire</span></label><label class="chip"><input type="checkbox" name="lic" value="Beefeater" data-tipo="Ginebra"><span>Beefeater</span></label><label class="chip"><input type="checkbox" name="lic" value="Hendrick&#x27;s" data-tipo="Ginebra"><span>Hendrick&#x27;s</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Ginebra" data-g="5"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="5" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Brandy / Cognac</span><b class="cuenta" data-g="6"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Presidente" data-tipo="Brandy / Cognac"><span>Presidente</span></label><label class="chip"><input type="checkbox" name="lic" value="Don Pedro" data-tipo="Brandy / Cognac"><span>Don Pedro</span></label><label class="chip"><input type="checkbox" name="lic" value="Hennessy" data-tipo="Brandy / Cognac"><span>Hennessy</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Brandy / Cognac" data-g="6"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="6" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Cremas y licores</span><b class="cuenta" data-g="7"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Kahlúa" data-tipo="Cremas y licores"><span>Kahlúa</span></label><label class="chip"><input type="checkbox" name="lic" value="Licor de café" data-tipo="Cremas y licores"><span>Licor de café</span></label><label class="chip"><input type="checkbox" name="lic" value="Jägermeister" data-tipo="Cremas y licores"><span>Jägermeister</span></label><label class="chip"><input type="checkbox" name="lic" value="Amaretto" data-tipo="Cremas y licores"><span>Amaretto</span></label><label class="chip"><input type="checkbox" name="lic" value="Frangelico" data-tipo="Cremas y licores"><span>Frangelico</span></label><label class="chip"><input type="checkbox" name="lic" value="Midori" data-tipo="Cremas y licores"><span>Midori</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Cremas y licores" data-g="7"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="7" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+<details class="grupo">
+  <summary><span>Vino y espumoso</span><b class="cuenta" data-g="8"></b></summary>
+  <div class="chips"><label class="chip"><input type="checkbox" name="lic" value="Vino mexicano (Valle de Guadalupe)" data-tipo="Vino y espumoso"><span>Vino mexicano (Valle de Guadalupe)</span></label><label class="chip"><input type="checkbox" name="lic" value="Espumoso / champaña" data-tipo="Vino y espumoso"><span>Espumoso / champaña</span></label><label class="chip"><input type="checkbox" name="lic" value="Sidra" data-tipo="Vino y espumoso"><span>Sidra</span></label>
+    <label class="chip otro"><input type="checkbox" name="tipo" value="Vino y espumoso" data-g="8"><span>Otro…</span></label>
+  </div>
+  <input class="otro-txt" data-g="8" type="text" placeholder="¿Cuál? (marca o presentación)" hidden>
+</details>
+    <label class="campo" for="texto">¿Buscabas otra cosa? <small>(opcional)</small></label>
+    <textarea id="texto" rows="2" placeholder="Ej.: tequila en botella chica, un vino para regalo…"></textarea>
+    <p class="campo">¿Te avisamos cuando llegue? <small>(opcional, deja uno o los dos)</small></p>
+    <label class="sub" for="wa">Tu WhatsApp</label>
+    <input id="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="10 dígitos">
+    <label class="sub" for="mail">Tu correo</label>
+    <input id="mail" type="email" inputmode="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+    <button type="submit" id="enviar">Enviar</button>
+    <p class="aviso">Solo para avisarte cuando llegue.</p>
+  </form>
+  <div class="gracias" id="gracias">
+    <h2>¡Gracias!</h2>
+    <p>Ya lo anotamos. Si dejaste tu WhatsApp o tu correo, te avisamos cuando llegue.</p>
+  </div>
+  <section class="tienda">
+    <h3>Ultra-Mart Ximbal</h3>
+    <p><b>Horario:</b> Abierto las 24 horas</p>
+    <p><b>Dirección:</b> <span class="pend">pendiente</span> </p>
+    <p><b>Correo:</b> <a href="mailto:tiendasultramart@gmail.com">tiendasultramart@gmail.com</a></p><p><b>Messenger:</b> <span class="pend">liga de Facebook: pendiente</span></p>
+  </section>
+</main>
+<footer>Ultra-Mart · Ximbal</footer>
+<script>
+const GF = {"action": "https://docs.google.com/forms/d/e/1FAIpQLSexG6n58ygZi1DjO5fGS_UoCQetKo-AVmYmZHqLwHeDXECqNQ/formResponse", "licores": "entry.563902406", "tipo": "entry.1820853624", "texto": "entry.1859549683", "correo": "entry.697829841", "whatsapp": "entry.824329877", "canal": "entry.387450677"};
+const canal = (new URLSearchParams(location.search).get('c') || 'directo').slice(0,30);
+const f = document.getElementById('f');
+function contar(){
+  document.querySelectorAll('.cuenta').forEach(b=>{
+    const det=b.closest('details');
+    const n=det.querySelectorAll('input[type=checkbox]:checked').length;
+    b.textContent = n ? n : '';
+  });
+}
+f.addEventListener('change', ev=>{
+  const t=ev.target;
+  if(t.name==='tipo'){
+    const box=document.querySelector('.otro-txt[data-g="'+t.dataset.g+'"]');
+    box.hidden=!t.checked; if(t.checked) box.focus();
+  }
+  contar();
+});
+f.addEventListener('submit', async ev=>{
+  ev.preventDefault();
+  const lic=[...f.querySelectorAll('input[name=lic]:checked')].map(x=>x.value);
+  const tipos=[];
+  f.querySelectorAll('input[name=tipo]:checked').forEach(x=>{
+    const txt=document.querySelector('.otro-txt[data-g="'+x.dataset.g+'"]').value.trim();
+    if(txt) lic.push(x.value+': '+txt); else tipos.push(x.value);
+  });
+  const texto=document.getElementById('texto').value.trim();
+  const wa=document.getElementById('wa').value.replace(/[^0-9+]/g,'').slice(0,15);
+  const mail=document.getElementById('mail').value.trim().slice(0,120);
+  if(!lic.length && !tipos.length && !texto){ alert('Marca o escribe al menos un licor.'); return; }
+  const btn=document.getElementById('enviar'); btn.disabled=true; btn.textContent='Enviando…';
+  if(GF.action){
+    const d=new URLSearchParams();
+    d.append(GF.licores, lic.join(', ')); d.append(GF.tipo, tipos.join(', '));
+    d.append(GF.texto, texto); d.append(GF.correo, mail); d.append(GF.whatsapp, wa); d.append(GF.canal, canal);
+    try{ await fetch(GF.action,{method:'POST',mode:'no-cors',body:d}); }catch(e){}
+  } else {
+    console.log('VISTA PREVIA, no se envía:', {licores:lic.join(', '), tipo:tipos.join(', '), texto, correo:mail, whatsapp:wa, canal});
+  }
+  f.style.display='none'; document.getElementById('gracias').style.display='block';
+  window.scrollTo(0,0);
+});
+</script>
+</body>
+</html>
